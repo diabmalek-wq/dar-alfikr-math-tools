@@ -4,6 +4,8 @@ Tooling and finished worksheets for Mr Malek Thiab's mathematics work (Dar Alfik
 
 Read `docs/HOUSE-RULES.md` and `docs/LESSONS-LEARNED.md` before changing an engine or a worksheet.
 
+Everything we achieved (Sawab platform and teaching work, to 30 Nov 2026): docs/ACHIEVEMENTS.md. Sawab version notes: docs/sawab/.
+
 ## Where things are
 
 | Folder | What it holds |
