@@ -140,3 +140,6 @@ The Grade 11 Lesson 10-1 Introduction to Vectors deck (Week 12) was approved as 
 
 ## Weekly plan, revision week (Week 16, 20-24 Dec 2026)
 - Revision lessons are spread over the sessions that exist (Thursday off). Fill only the Classwork cells; no Pre-class, Post-class, HW or Quiz. When the portal changes the sessions, re-read the textareas and fill any empty cell; split the revision content over the sessions each section actually has (10A had two, 10C four, 11B three).
+## Session notes 28 Dec 2026
+
+Universal rules merged (instructions + Math Project Guide + README/HOUSE-RULES); Grade 11 Term 2 is PreCalculus, Lesson 5.1 Unit Circle sample set built; AP Precalculus Unit 1 Study Guide built (13 pp, blueprint 40 MCQ/120 min). Open flag: verify claimed May 2027 AP blueprint change on AP Central. Detail: `docs/SESSION-NOTES-2026-12-28.md`.
