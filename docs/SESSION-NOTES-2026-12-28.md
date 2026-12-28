@@ -31,6 +31,13 @@ Teacher of record: Mr Malek Thiab, Dar Alfikr School.
 ## AP Precalculus Unit 1 Study Guide (built 28 Dec 2026)
 - 13 pages, CED 1.1–1.14, from Drive AP materials and
   `builders/ap-precalculus/` booklet notes.
-- Blueprint printed: current College Board 40 MCQ / 120 min, FRQ 30 + 30 min.
-- OPEN FLAG: repo booklet notes claim a May 2027 blueprint change
-  (42 MCQ / 105 min). Verify on AP Central before printing in that format.
+- Blueprint CORRECTED 28 Dec 2026: AP Central confirms from May 2027:
+  42 MCQ / 105 min (29 no-calculator / 65 + 13 calculator / 40) and
+  4 FRQ / 70 min (35 + 35). Repo/Sawab/book 42/105 figure was right
+  for 2026-27. Guide rebuilt (13 pp) with May 2027 format.
+  Source: https://apcentral.collegeboard.org/courses/ap-precalculus/exam
+
+## AP source PDFs received 28 Dec 2026 (pending Chrome upload)
+- Precalculus_Exam_Questions.pdf (22 pp), Precalculus_Practice_Exam.pdf (17 pp),
+  AP_Precalculus_Book.pdf (317 pp, Units 1-3). Destination:
+  `builders/ap-precalculus/sources/`. Upload via Malek's Chrome when available.
